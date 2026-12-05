@@ -17,6 +17,11 @@
         "bikin grup baru",
         "bikinin grup baru",
         "tolong buatkan grup"
+      ],
+      [
+        "gawekna grup anyar sing jenenge",
+        "gawe grup",
+        "gaweo grup anyar"
       ]
     ],
     "setsubject": [
@@ -29,6 +34,7 @@
       ],
       [
         "ganti nama grup menjadi",
+        "ubah nama grup",
         "atur nama grup",
         "namain ulang grup"
       ]
@@ -106,8 +112,7 @@
       ]
     ],
     "test": [
-      "testing",
-      ["test ing"]
+      "testing"
     ],
     "chatmode": [
       [
@@ -122,6 +127,14 @@
         "ke mode ngobrol",
         "ganti ke mode ngobrol"
       ]
-    ]
+    ],
+    "status": [
+      [
+        "display your status"
+      ],
+      [
+        "perlihatkan statusmu"
+      ]
+    ],
   }
 }
