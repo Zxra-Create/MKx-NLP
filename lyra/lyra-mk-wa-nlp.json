@@ -130,11 +130,13 @@
     ],
     "status": [
       [
-        "display your status"
+        "display your status",
+        "show your status"
       ],
       [
-        "perlihatkan statusmu"
+        "perlihatkan statusmu",
+        "tampilkan statusmu"
       ]
-    ],
+    ]
   }
 }
